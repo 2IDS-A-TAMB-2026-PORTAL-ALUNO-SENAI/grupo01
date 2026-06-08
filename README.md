@@ -1,103 +1,86 @@
-# 🎓 Portal do Aluno SENAI
+# 🎓 Situação de Aprendizagem 02
 
 ## 📖 Sobre o Projeto
 
-O Portal do Aluno SENAI é um sistema web desenvolvido com o objetivo de facilitar o cadastro de alunos interessados nos cursos oferecidos pela instituição. Além de apresentar informações institucionais sobre o SENAI, o sistema disponibiliza recursos de acessibilidade para garantir uma melhor experiência aos usuários.
+A Situação de Aprendizagem 02 consiste no desenvolvimento de um site institucional com página inicial e página de cadastro, aplicando conceitos de desenvolvimento web, responsividade, acessibilidade e validação de formulários. O sistema foi desenvolvido para proporcionar uma navegação intuitiva e inclusiva aos usuários.
 
----
+## 🎯 Objetivos
 
-## 🚀 Funcionalidades
-
-* Página inicial com informações institucionais.
-* Cadastro de alunos.
-* Validação de formulário em JavaScript.
-* Máscaras para CPF e telefone.
-* Feedback visual utilizando SweetAlert2.
-* Carrossel de imagens.
-* Tema escuro (Dark Mode).
-* Modo Alto Contraste.
-* Aumento e redução do tamanho da fonte.
-* Integração com VLibras para acessibilidade em Libras.
-* Layout responsivo utilizando Bootstrap 5.
-
----
+- Desenvolver páginas web utilizando HTML5, CSS3 e JavaScript;
+- Aplicar conceitos de acessibilidade digital;
+- Criar formulários com validação de dados;
+- Implementar recursos de usabilidade e responsividade;
+- Organizar o projeto utilizando uma estrutura de pastas adequada.
 
 ## 🛠️ Tecnologias Utilizadas
 
-* HTML5
-* CSS3
-* JavaScript
-* Bootstrap 5
-* Bootstrap Icons
-* SweetAlert2
-* IMask
-* VLibras
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- SweetAlert2
+- VLibras
 
----
+## ⚙️ Funcionalidades
 
-## 📋 Estrutura do Projeto
+- Página inicial institucional;
+- Página de cadastro;
+- Validação de campos obrigatórios;
+- Alertas personalizados com SweetAlert2;
+- Menu de navegação responsivo;
+- Botão de alto contraste;
+- Controle de aumento e redução de fonte;
+- Integração com VLibras;
+- Layout responsivo para diferentes dispositivos.
+
+## 📁 Estrutura do Projeto
 
 ```text
-📁 projeto
-│
-├── index.html
-├── cadastro.html
-├── css/
-│   └── style.css
+SITUAÇÃO_APRENDIZAGEM_02/
 │
 ├── assets/
 │   └── images/
+│       ├── img1.jpg
 │       ├── img2.png
 │       ├── img3.jpg
 │       ├── img4.jpeg
-│       └── logo_branco.png
+│       ├── logo_branco.png
+│       └── logo.png
 │
-└── README.md
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── java_script.js
+│
+├── index.html
+└── cadastro.html
 ```
 
----
+## 🔍 Recursos Desenvolvidos
 
-## ♿ Recursos de Acessibilidade
+Durante o desenvolvimento do projeto foram implementados:
 
-O sistema foi desenvolvido considerando boas práticas de acessibilidade, oferecendo:
+- Estrutura HTML semântica;
+- Estilização personalizada com CSS;
+- Responsividade utilizando Bootstrap 5;
+- Formulários com validação em JavaScript;
+- Alertas interativos utilizando SweetAlert2;
+- Controle de acessibilidade (alto contraste e ajuste de fonte);
+- Integração com VLibras;
+- Organização de arquivos em pastas específicas para imagens, estilos e scripts.
 
-* Ajuste do tamanho da fonte.
-* Alto contraste.
-* Tema escuro.
-* Compatibilidade com VLibras.
-* Navegação simplificada.
-* Interface responsiva.
+## 👥 Integrantes
 
----
+- Rubens
+- Nicoly
+- Erick
+- Anthony
 
-## 📄 Cadastro de Alunos
+## 🏫 Instituição
 
-O formulário realiza validações para:
+Serviço Nacional de Aprendizagem Industrial (SENAI)
 
-* Nome completo.
-* E-mail válido.
-* Telefone completo.
-* CPF formatado.
-* Curso selecionado.
-* Turno selecionado.
-* Aceite dos termos.
+## 📝 Observação
 
-Após a validação, uma mensagem de confirmação é exibida ao usuário.
-
----
-
-## 👨‍💻 Equipe de Desenvolvimento
-
-Projeto desenvolvido como atividade acadêmica do SENAI com foco em:
-
-* Desenvolvimento Web.
-* Acessibilidade Digital.
-* Validação de Formulários.
-* Responsividade.
-* Experiência do Usuário (UX).
-
----
-
-## 📌 Versão
-
-Versão 1.0 – 2026
+Este projeto foi desenvolvido para fins educacionais, visando a aplicação prática de conceitos de desenvolvimento web, acessibilidade, responsividade e experiência do usuário.

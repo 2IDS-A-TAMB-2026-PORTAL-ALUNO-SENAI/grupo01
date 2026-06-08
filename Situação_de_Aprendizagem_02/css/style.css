@@ -1,0 +1,407 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#f4f6f9;
+font-family:Arial,Helvetica,sans-serif;
+transition:.3s;
+}
+
+/* MENU */
+
+.topo{
+background:#2957A4;
+padding:15px;
+}
+
+.nav-pills .nav-link{
+color:white;
+border-radius:10px;
+margin:0 5px;
+}
+
+.nav-pills .nav-link:hover{
+background:#ffffff33;
+}
+
+.nav-pills .nav-link.active{
+background:white;
+color:#2957A4;
+}
+
+/* ACESSIBILIDADE */
+
+.acessibilidade{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
+margin-bottom:20px;
+}
+
+.acessibilidade button{
+    padding:10px 16px;
+    border-radius:10px;
+    border:none;
+    background:white;
+    color:#2957A4;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.acessibilidade button:hover{
+    background:#e9ecef;
+    transform:scale(1.05);
+}
+
+body.contraste .nav-link{
+    color: yellow !important;
+}
+
+body.contraste .nav-link.active{
+    background: yellow !important;
+    color: black !important;
+}
+
+body.contraste .topo{
+    background:black !important;
+    border-bottom:3px solid yellow;
+}
+
+body.contraste .btn-primary{
+    background:yellow !important;
+    color:black !important;
+    border:2px solid yellow !important;
+}
+
+/* TITULOS */
+
+.subtitulo{
+text-align:center;
+font-size:38px;
+margin-top:35px;
+font-weight:bold;
+color:#2957A4;
+}
+
+/* TEXTO */
+
+.explicacao{
+    max-width:1000px;
+    width:calc(100% - 30px);
+    margin:30px auto;
+    padding:35px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.1);
+    font-size:18px;
+    text-align:center;
+}
+/* CAROUSEL */
+
+.carousel{
+max-width:1100px;
+margin:40px auto;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+
+.carousel-item img{
+height:450px;
+object-fit:cover;
+}
+
+/* FORM */
+
+.card{
+border:none;
+border-radius:20px;
+padding:20px;
+box-shadow:0 0 20px rgba(0,0,0,.08);
+}
+
+.form-control{
+padding:12px;
+border-radius:10px;
+}
+
+.btn-primary{
+padding:10px 30px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#2957A4;
+color:white;
+margin-top:80px;
+}
+
+footer a{
+color:#dfe8ff;
+text-decoration:none;
+display:inline-block;
+margin-bottom:10px;
+}
+
+footer a:hover{
+color:white;
+}
+
+footer p{
+margin-bottom:10px;
+}
+
+footer i{
+margin-right:8px;
+}
+
+.logo-footer{
+width:80px;
+border-radius:10px;
+transition:.3s;
+}
+
+.logo-footer:hover{
+transform:scale(1.08);
+}
+
+/* DARK MODE */
+
+body.dark{
+background:#121212;
+color:white;
+}
+
+body.dark .card,
+body.dark .explicacao,
+body.dark .container{
+background:#1e1e1e;
+color:white;
+}
+
+body.dark input,
+body.dark button,
+body.dark textarea,
+body.dark select{
+background:#2c2c2c;
+color:white;
+border:2px solid #555;
+}
+
+body.dark .form-control,
+body.dark .form-select{
+    background:#2c2c2c !important;
+    color:white !important;
+    border:2px solid #555 !important;
+}
+
+body.dark .form-control::placeholder{
+    color:#cfcfcf !important;
+}
+
+body.dark .input-group-text{
+    background:#2c2c2c !important;
+    color:white !important;
+    border:2px solid #555 !important;
+}
+
+body.dark .form-control:focus,
+body.dark .form-select:focus{
+    background:#2c2c2c !important;
+    color:white !important;
+    border-color:#888 !important;
+    box-shadow:none !important;
+}
+body.dark label,
+body.dark .form-check-label{
+    color:white !important;
+}
+
+
+
+/* CONTRASTE */
+
+body.contraste .form-control:focus,
+body.contraste .form-select:focus{
+    background:black !important;
+    color:yellow !important;
+    border-color:yellow !important;
+    box-shadow:none !important;
+}
+
+body.contraste{
+background:black!important;
+color:yellow!important;
+}
+
+body.contraste .card,
+body.contraste .explicacao{
+    background:black;
+    border:3px solid yellow;
+}
+
+body.contraste input,
+body.contraste textarea,
+body.contraste select{
+background:black;
+color:yellow;
+border:2px solid yellow;
+}
+
+body.contraste label,
+body.contraste .form-check-label{
+    color:yellow !important;
+}
+body.contraste h1,
+body.contraste h2,
+body.contraste h3,
+body.contraste p{
+color:yellow!important;
+}
+
+body.contraste .acessibilidade button{
+    background:yellow;
+    color:black;
+    border:2px solid black;
+}
+
+body.contraste footer{
+    background:black !important;
+    border-top:3px solid yellow;
+}
+
+body.contraste footer a,
+body.contraste footer p,
+body.contraste footer h5{
+    color:yellow !important;
+}
+
+body.contraste .form-control,
+body.contraste .form-select{
+    background:black !important;
+    color:yellow !important;
+    border:2px solid yellow !important;
+}
+
+body.contraste .form-control::placeholder{
+    color:#cccc00 !important;
+}
+
+body.contraste .input-group-text{
+    background:black !important;
+    color:yellow !important;
+    border:2px solid yellow !important;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .subtitulo{
+        font-size:30px;
+    }
+
+    .explicacao{
+        width:calc(100% - 20px);
+        padding:25px;
+        font-size:16px;
+    }
+
+    .carousel-item img{
+        height:250px;
+    }
+
+}
+
+body.contraste [vw],
+body.contraste [vw-access-button],
+body.contraste .vw-plugin-wrapper{
+    all: revert;
+}
+
+body.dark .topo{
+    background:#121212 !important;
+    border-bottom:2px solid #333;
+}
+
+body.dark footer{
+    background:#121212 !important;
+}
+
+.card-form{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.08);
+}
+
+body.dark .card-form{
+    background:#1e1e1e;
+    color:white;
+}
+
+body.contraste .card-form{
+    background:black;
+    color:yellow;
+    border:3px solid yellow;
+}
+
+:root{
+    --fonte: 16px;
+}
+
+body{
+    font-size: var(--fonte);
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.navbar .nav-link:hover {
+    color: #dfe8ff !important;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+}
+
+/* RESPONSIVIDADE MENU */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar .btn {
+        width: 100%;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+}
